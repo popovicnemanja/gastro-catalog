@@ -6,3 +6,4 @@ next-env.d.ts
 /exports/
 /public/pdf/
 .DS_Store
+/preview-artifact/
