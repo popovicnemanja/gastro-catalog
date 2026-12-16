@@ -20,6 +20,7 @@
   --color-sand-400: #c6b597;
   --color-earth-600: #7a5c43;
   --color-earth-800: #4a3a2c;
+  --color-gold-800: #6b5431; /* sitan zlatni tekst na svetloj podlozi (kontrast ≥ 4.5:1) */
   --color-gold-700: #82683d;
   --color-gold-500: #a88a55;
   --color-gold-400: #bfa273;
@@ -49,6 +50,15 @@
   text-transform: uppercase;
   letter-spacing: 0.24em;
   font-size: 6.4pt;
+  line-height: 1.3;
+}
+/* Najmanji natpis u dokumentima: 6.2 pt (minimum za štampu je 6 pt – proverava npm run check:print). */
+@utility eyebrow-sm {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 6.2pt;
   line-height: 1.3;
 }
 @utility display {

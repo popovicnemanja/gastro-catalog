@@ -39,11 +39,11 @@ export function IllustrativeLabel({
         "absolute z-10 flex items-center gap-[1.4mm] rounded-[0.8mm] bg-forest-950/60 px-[1.8mm] py-[0.9mm] font-sans text-cream-100/90",
         cornerClass[corner],
       )}
-      style={{ ...style, fontSize: "4.9pt", letterSpacing: "0.06em", lineHeight: 1.2 }}
+      style={{ ...style, fontSize: "6pt", letterSpacing: "0.05em", lineHeight: 1.2 }}
     >
       <span className="font-semibold uppercase tracking-[0.16em] text-gold-300">Ilustrativna fotografija · prototip</span>
       {photo.credit && (
-        <span className="opacity-80">
+        <span className="opacity-90">
           {photo.credit.author} · {photo.credit.license}
         </span>
       )}
@@ -126,8 +126,8 @@ export function PhotoSlot({
             <div className={cn("eyebrow mt-[3.5mm] ph", dark ? "text-cream-100/85" : "text-forest-800/80")}>{slot.label}</div>
             {slot.hint && (
               <div
-                className={cn("mt-[1.6mm] font-sans", dark ? "text-cream-100/55" : "text-forest-800/55")}
-                style={{ fontSize: "5.6pt", letterSpacing: "0.04em", lineHeight: 1.45 }}
+                className={cn("mt-[1.6mm] font-sans", dark ? "text-cream-100/80" : "text-forest-800/80")}
+                style={{ fontSize: "6pt", letterSpacing: "0.04em", lineHeight: 1.45 }}
               >
                 {slot.hint}
               </div>

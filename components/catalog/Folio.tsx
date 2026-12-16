@@ -21,16 +21,16 @@ export function Folio({
       style={{ left: "var(--margin)", right: "var(--margin)", bottom: "10mm" }}
     >
       <div className="flex items-baseline gap-[3mm]">
-        <span className={cn("font-serif tabular", dark ? "text-gold-300" : "text-gold-700")} style={{ fontSize: "11pt" }}>
+        <span className={cn("font-serif tabular", dark ? "text-gold-300" : "text-gold-800")} style={{ fontSize: "11pt" }}>
           {String(page).padStart(2, "0")}
         </span>
         {section && (
-          <span className={cn("eyebrow", dark ? "text-cream-100/60" : "text-forest-800/60")} style={{ fontSize: "5.6pt" }}>
+          <span className={cn("eyebrow-sm", dark ? "text-cream-100/80" : "text-forest-800/80")}>
             {section}
           </span>
         )}
       </div>
-      <span className={cn("eyebrow", dark ? "text-cream-100/60" : "text-forest-800/60")} style={{ fontSize: "5.6pt" }}>
+      <span className={cn("eyebrow-sm", dark ? "text-cream-100/80" : "text-forest-800/80")}>
         <Text>{company.name}</Text> · {documentMeta.catalogTitle}
       </span>
     </div>

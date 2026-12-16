@@ -18,8 +18,13 @@ function getBrowser() {
       .launch({ executablePath: process.env.CHROMIUM_PATH || undefined })
       .catch((e) => {
         browserPromise = null;
+        // Važno: "npx playwright install" bi instalirao Chromium za NAJNOVIJI Playwright,
+        // a ne za verziju playwright-core iz projekta – zato uvek "npm run pdf:browser".
         throw new Error(
-          `Chromium nije pronađen. Pokrenite "npx playwright install chromium" ili postavite CHROMIUM_PATH.\n${e}`,
+          `Chromium za PDF izvoz nije pronađen.\n` +
+            `Pokrenite: npm run pdf:browser  (isto što i: npx playwright-core install chromium)\n` +
+            `Na Linux serveru po potrebi: npx playwright-core install --with-deps chromium\n` +
+            `Ili postavite CHROMIUM_PATH na putanju do postojećeg Chromium/Chrome programa.\n\n${e}`,
         );
       });
   }

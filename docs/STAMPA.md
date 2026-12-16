@@ -14,6 +14,7 @@ proglašene štamparski spremnim**. Sledeća tabela razdvaja ono što je urađen
 | Sigurna zona | tekst i logo najmanje 5 mm od linije sečenja (vidljivo u pregledu kao plava linija) |
 | Fontovi | svi ugrađeni kao TrueType subset (EB Garamond, Jost) – nema Type 3 fontova |
 | Srpski znakovi | č ć š ž đ Č Ć Š Ž Đ ispravni u tekstu PDF-a (proverena ekstrakcija teksta) |
+| Veličina i kontrast teksta | sav tekst ≥ 6 pt; kontrast ≥ 4.5:1 prema stvarnoj pozadini (tekst ≥ 14 pt: ≥ 3:1) – automatska provera `npm run check:print`. Sitan zlatni tekst na svetloj podlozi koristi tamniju nijansu `gold-800`. |
 | Tekst i QR | vektorski |
 | Fotografije | ugrađene u originalnoj rezoluciji bez dodatne kompresije (ilustrativna naslovna: ~353 ppi u konačnoj veličini) |
 

@@ -15,7 +15,7 @@ export function ContactList({ tone = "dark", className }: { tone?: "dark" | "lig
     <dl className={cn("grid grid-cols-[auto_1fr] items-baseline gap-x-[5mm] gap-y-[2.4mm]", className)}>
       {rows.map((r) => (
         <div key={r.key} className="contents">
-          <dt className={cn("eyebrow", onDark ? "text-gold-300" : "text-gold-700")} style={{ fontSize: "5.6pt" }}>
+          <dt className={cn("eyebrow-sm", onDark ? "text-gold-300" : "text-gold-800")}>
             {r.label}
           </dt>
           <dd className={cn("font-sans", onDark ? "text-cream-50" : "text-forest-900")} style={{ fontSize: "8.4pt", fontWeight: 400, letterSpacing: "0.02em" }}>

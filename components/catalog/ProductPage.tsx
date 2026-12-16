@@ -60,12 +60,9 @@ export function ProductPage({
         className="absolute flex items-center justify-between"
         style={{ left: `${PHOTO_W + 12}mm`, right: "var(--margin)", top: "15mm" }}
       >
-        <span className="eyebrow text-forest-800/55" style={{ fontSize: "5.6pt" }}>
-          {section}
-        </span>
-        <span className="font-serif text-gold-700" style={{ fontSize: "10pt" }}>
-          {cat?.number}
-        </span>
+        <span className="eyebrow-sm text-forest-800/80">{section}</span>
+        {/* Broj kategorije je uvek označen rečju „Kategorija“ – broj strane je samo u podnožju (Folio). */}
+        {cat && <span className="eyebrow-sm text-gold-800">Kategorija {cat.number}</span>}
       </div>
 
       {/* Priča o proizvodu */}
@@ -99,7 +96,7 @@ export function ProductPage({
         className="absolute border-l-[0.35mm] border-gold-500 pl-[4.5mm]"
         style={{ left: `${PHOTO_W + 12}mm`, right: "var(--margin)", bottom: `${297 - SPLIT_Y + 12}mm` }}
       >
-        <div className="eyebrow text-gold-700" style={{ fontSize: "5.8pt" }}>
+        <div className="eyebrow-sm text-gold-800">
           Preporuka za upotrebu
         </div>
         <p className="mt-[2mm] font-serif italic text-forest-800" style={{ fontSize: "10.5pt", lineHeight: 1.42 }}>
@@ -130,7 +127,7 @@ export function ProductPage({
                 <div className="font-sans text-forest-900" style={{ fontSize: "7.8pt", fontWeight: 400 }}>
                   <Text>{opt.type}</Text>
                 </div>
-                <div className="mt-[0.6mm] font-serif text-gold-700" style={{ fontSize: "10.5pt", fontWeight: 500 }}>
+                <div className="mt-[0.6mm] font-serif text-gold-800" style={{ fontSize: "10.5pt", fontWeight: 500 }}>
                   <Text>{opt.weight}</Text>
                 </div>
               </li>
@@ -145,7 +142,7 @@ export function ProductPage({
           <dl className="mt-[3mm] border-t-[0.2mm] border-gold-500/60">
             {p.specs.map((s) => (
               <div key={s.label} className="flex items-baseline justify-between gap-[3mm] border-b-[0.2mm] border-forest-900/12 py-[1.75mm]">
-                <dt className="eyebrow text-forest-800/60" style={{ fontSize: "5.4pt", letterSpacing: "0.16em" }}>
+                <dt className="eyebrow-sm text-forest-800/80" style={{ letterSpacing: "0.14em" }}>
                   {s.label}
                 </dt>
                 <dd className="text-right font-sans text-forest-900" style={{ fontSize: "7.6pt", fontWeight: 400 }}>

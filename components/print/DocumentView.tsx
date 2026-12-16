@@ -19,10 +19,16 @@ export function DocumentView({
   return (
     <div className="min-h-screen bg-[#2a2d2b] print:bg-transparent">
       <PageStyle geo={geo} />
-      <PreviewToolbar doc={doc} variant={geo.variant} title={title} pageCount={pageCount} />
-      <main className="preview-stack flex flex-col items-center gap-[12mm] py-[14mm] print:block print:py-0">
-        {children}
-      </main>
+      <PreviewToolbar doc={doc} variant={geo.variant} title={title} pageCount={pageCount} sheetWidthMm={geo.pageW} />
+      {/* items-center-safe: kad je strana šira od ekrana (veće uvećanje), poravnava se uz levu ivicu
+          umesto da joj levi deo nestane van ekrana; ostatak se dohvata horizontalnim skrolom. */}
+      {/* Horizontalni skrol ostaje unutar ovog okvira: stranica nikad nije šira od ekrana,
+          pa mobilni browser ne smanjuje ceo prikaz (i traku sa alatima). */}
+      <div className="preview-scroll overflow-x-auto overscroll-x-contain print:overflow-visible">
+        <main className="preview-stack flex flex-col items-center-safe gap-[12mm] px-[3mm] py-[14mm] print:block print:p-0">
+          {children}
+        </main>
+      </div>
     </div>
   );
 }

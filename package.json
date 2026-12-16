@@ -8,7 +8,9 @@
     "build": "next build",
     "start": "next start -p 3000",
     "pdf": "node scripts/export-pdf.mjs",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "pdf:browser": "playwright-core install chromium",
+    "check:print": "node scripts/check-print.mjs"
   },
   "engines": {
     "node": ">=20.9"

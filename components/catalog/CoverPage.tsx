@@ -41,9 +41,9 @@ export function CoverPage({ geo }: { geo: Geometry }) {
     >
       {/* Zaglavlje */}
       <header className="absolute flex items-start justify-between" style={{ left: "18mm", right: "18mm", top: "16mm" }}>
-        <span className="eyebrow mt-[10mm] w-[50mm] text-cream-100/80">{documentMeta.catalogTitle}</span>
+        <span className="eyebrow mt-[10mm] w-[50mm] text-cream-100/95">{documentMeta.catalogTitle}</span>
         <LogoMark size={23} tone="light" />
-        <span className="eyebrow mt-[10mm] w-[50mm] text-right text-cream-100/80">
+        <span className="eyebrow mt-[10mm] w-[50mm] text-right text-cream-100/95">
           Izdanje <Text>[GODINA]</Text>
         </span>
       </header>
@@ -68,10 +68,10 @@ export function CoverPage({ geo }: { geo: Geometry }) {
         className="absolute flex items-center justify-between border-t-[0.2mm] border-cream-100/20 pt-[4mm]"
         style={{ left: "18mm", right: "18mm", bottom: "14mm" }}
       >
-        <span className="eyebrow text-cream-100/60" style={{ fontSize: "5.8pt" }}>
+        <span className="eyebrow-sm text-cream-100/75">
           {collaboration.map((c) => c.title).join("  ·  ")}
         </span>
-        <span className="eyebrow text-cream-100/60" style={{ fontSize: "5.8pt" }}>
+        <span className="eyebrow-sm text-cream-100/75">
           <Text>{company.contact.website}</Text>
         </span>
       </footer>

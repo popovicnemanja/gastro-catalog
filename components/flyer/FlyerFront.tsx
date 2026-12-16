@@ -27,7 +27,7 @@ export function FlyerFront({ geo }: { geo: Geometry }) {
               className="absolute inset-0"
               style={{
                 background:
-                  "linear-gradient(to bottom, rgba(19,27,21,.72) 0%, rgba(19,27,21,0) 30%), linear-gradient(to top, #1a251d 0%, #1a251d 3%, rgba(26,37,29,.86) 13%, rgba(26,37,29,0) 42%), rgba(19,27,21,.1)",
+                  "linear-gradient(to bottom, rgba(19,27,21,.86) 0%, rgba(19,27,21,.58) 15%, rgba(19,27,21,0) 34%), linear-gradient(to top, #1a251d 0%, #1a251d 3%, rgba(26,37,29,.86) 13%, rgba(26,37,29,0) 42%), rgba(19,27,21,.1)",
               }}
             />
           </PhotoSlot>
@@ -52,7 +52,7 @@ export function FlyerFront({ geo }: { geo: Geometry }) {
 
       {/* Glavne kategorije */}
       <div className="absolute" style={{ left: "16mm", right: "16mm", top: `${PHOTO_H + 32}mm` }}>
-        <div className="eyebrow mb-[3.5mm] text-center text-cream-100/55" style={{ fontSize: "5.6pt" }}>
+        <div className="eyebrow-sm mb-[3.5mm] text-center text-cream-100/75">
           Asortiman
         </div>
         <ul className="grid grid-cols-2 border-t-[0.2mm] border-cream-100/15">
@@ -74,7 +74,7 @@ export function FlyerFront({ geo }: { geo: Geometry }) {
       </div>
 
       <div className="absolute text-center" style={{ left: "var(--margin)", right: "var(--margin)", bottom: "9mm" }}>
-        <span className="eyebrow text-cream-100/55" style={{ fontSize: "5.4pt" }}>
+        <span className="eyebrow-sm text-cream-100/75">
           {collaboration.map((c) => c.title).join("  ·  ")}
         </span>
       </div>

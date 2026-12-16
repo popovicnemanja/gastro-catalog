@@ -43,7 +43,7 @@ export function FlyerBack({ geo }: { geo: Geometry }) {
           {collaboration.map((c, i) => (
             <li key={c.id} className="border-b-[0.2mm] border-forest-900/12 py-[3.4mm]">
               <div className="flex items-baseline gap-[2.4mm]">
-                <span className="w-[5mm] font-serif italic text-gold-500" style={{ fontSize: "10pt" }}>
+                <span className="w-[5mm] font-serif italic text-gold-700" style={{ fontSize: "10pt" }}>
                   {NUMERALS[i]}
                 </span>
                 <span className="font-serif text-forest-900" style={{ fontSize: "12pt", fontWeight: 500 }}>
@@ -70,7 +70,7 @@ export function FlyerBack({ geo }: { geo: Geometry }) {
             <div className="rounded-[1mm] bg-cream-50 p-[2.2mm]">
               <QrCode value={company.qrTarget} size={20} />
             </div>
-            <div className="mt-[2.2mm] text-center font-sans text-cream-100/70" style={{ fontSize: "5.4pt", letterSpacing: "0.08em", lineHeight: 1.45 }}>
+            <div className="mt-[2.2mm] text-center font-sans text-cream-100/70" style={{ fontSize: "6pt", letterSpacing: "0.08em", lineHeight: 1.45 }}>
               Digitalni katalog
               <br />
               <span className="text-gold-300/90">
@@ -82,10 +82,10 @@ export function FlyerBack({ geo }: { geo: Geometry }) {
       </section>
 
       <div className="absolute flex items-center justify-between" style={{ left: "var(--margin)", right: "var(--margin)", bottom: "8mm" }}>
-        <span className="eyebrow text-cream-100/45" style={{ fontSize: "5.2pt" }}>
+        <span className="eyebrow-sm text-cream-100/75">
           <Text>{company.name}</Text>
         </span>
-        <span className="eyebrow text-cream-100/45" style={{ fontSize: "5.2pt" }}>
+        <span className="eyebrow-sm text-cream-100/75">
           {company.tagline}
         </span>
       </div>

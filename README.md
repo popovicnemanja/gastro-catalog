@@ -11,9 +11,24 @@ služi za prezentacioni sajt.
 
 ```bash
 npm install
-npx playwright install chromium   # jednom, za PDF izvoz (nije potrebno ako je CHROMIUM_PATH postavljen)
-npm run dev                       # http://localhost:3000
+npm run pdf:browser   # jednom: Chromium za PDF izvoz (≈ 150 MB)
+npm run dev           # http://localhost:3000
 ```
+
+### Chromium za PDF izvoz
+
+PDF se pravi pomoću paketa `playwright-core`, koji radi samo sa **tačno određenom verzijom
+Chromium-a**. Zato se Chromium instalira komandom iz projekta:
+
+| Komanda | Napomena |
+| --- | --- |
+| `npm run pdf:browser` | ✅ preporučeno – isto što i `npx playwright-core install chromium` |
+| `npx playwright-core install --with-deps chromium` | Linux server bez grafičkih biblioteka (traži administratorska prava) |
+| `CHROMIUM_PATH=/putanja/do/chrome npm run dev` | koristi već instaliran Chrome/Chromium (verzija mora biti bliska) |
+| ~~`npx playwright install chromium`~~ | ❌ ne koristiti: instalira Chromium za *najnoviji* Playwright, a ne za verziju iz projekta, pa izvoz javlja da Chromium nije pronađen |
+
+Posle nadogradnje `playwright-core` (npr. `npm update`) ponovo pokrenite `npm run pdf:browser`.
+Ako Chromium nedostaje, PDF dugme i `npm run pdf` prikazuju poruku sa tačnom komandom.
 
 | Adresa | Sadržaj |
 | --- | --- |
@@ -23,6 +38,21 @@ npm run dev                       # http://localhost:3000
 | `/api/pdf?doc=katalog&variant=stampa` | PDF izvoz (isto rade dugmad u pregledu) |
 
 Svi PDF-ovi odjednom (server mora da radi): `npm run pdf` → folder `exports/`.
+
+### Provere
+
+| Komanda | Šta proverava |
+| --- | --- |
+| `npm run typecheck` | TypeScript tipovi |
+| `npm run build` | produkcioni build |
+| `npm run check:print` | čitljivost u štampi: sav tekst ≥ 6 pt i kontrast ≥ 4.5:1 (≥ 3:1 za tekst od 14 pt naviše), meren prema stvarnoj pozadini, i preko fotografija (server mora da radi) |
+
+### Pregled na telefonu
+
+Pregled dokumenata automatski prilagođava stranu širini ekrana (dugme **Prilagodi**).
+Na telefonu i tabletu traka je jedan red: nazad · varijanta · podešavanja · PDF; uvećanje
+i prekidači su u panelu „Podešavanja“. Pri većem uvećanju strana se pomera vodoravno
+unutar pregleda, a traka ostaje iste veličine.
 
 ## Varijante izvoza
 

@@ -20,7 +20,7 @@ export function LogoMark({
     return <img src={logo.src} alt={logo.alt} style={{ height: `${size}mm` }} className={cn("w-auto", className)} />;
   }
   const color = tone === "light" ? "text-gold-300" : "text-gold-500";
-  const textColor = tone === "light" ? "text-cream-100/85" : "text-forest-800/80";
+  const textColor = tone === "light" ? "text-cream-50" : "text-forest-800";
   return (
     <div
       className={cn("relative grid place-items-center rounded-full", color, className)}
@@ -30,7 +30,7 @@ export function LogoMark({
         <circle cx="50" cy="50" r="49" fill="none" stroke="currentColor" strokeWidth="0.9" />
         <circle cx="50" cy="50" r="44.5" fill="none" stroke="currentColor" strokeWidth="0.45" strokeDasharray="1.2 2.2" />
       </svg>
-      <span className={cn("font-sans font-medium tracking-[0.32em] uppercase ph", textColor)} style={{ fontSize: `${size * 0.22}pt`, paddingLeft: "0.32em" }}>
+      <span className={cn("font-sans font-medium tracking-[0.32em] uppercase ph", textColor)} style={{ fontSize: `${Math.max(6, size * 0.26)}pt`, paddingLeft: "0.32em" }}>
         {company.logo.label.replace(/[[\]]/g, "")}
       </span>
     </div>
