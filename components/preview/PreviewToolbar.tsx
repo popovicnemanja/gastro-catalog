@@ -51,7 +51,7 @@ export function PreviewToolbar({
   const [zoom, setZoom] = useState(MAX_FIT_ZOOM);
   const [fit, setFit] = useState(true);
   const [ph, setPh] = useState(true);
-  const [guides, setGuides] = useState(variant !== "digital");
+  const [guides, setGuides] = useState(false);
   const [busy, setBusy] = useState(false);
   const [open, setOpen] = useState(false);
 
@@ -140,7 +140,7 @@ export function PreviewToolbar({
       <label className="flex cursor-pointer items-center gap-2">
         <input type="checkbox" className="size-4 accent-gold-400" checked={guides} onChange={(e) => setGuides(e.target.checked)} />
         <span>
-          Pomoćne linije:{variant !== "digital" && <> <span className="text-[#ff4fa3]">format</span> /</>}{" "}
+          Pomoćne linije:{variant !== "digital" && <> <span className="text-gold-400">format</span> /</>}{" "}
           <span className="text-[#4fc3ff]">sigurna zona 5 mm</span>
         </span>
       </label>
