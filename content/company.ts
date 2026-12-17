@@ -8,7 +8,7 @@ import type { Company } from "./types";
  * sertifikatima, kapacitetima ili karakteristikama proizvoda) – potvrditi ili izmeniti.
  */
 export const company: Company = {
-  name: "[NAZIV FIRME]",
+  name: "Linea Unica d.o.o.",
   tagline: "Iz šume, za vrhunsku kuhinju.",
   audienceLine: "Vrganji i šumske pečurke za restorane, hotele i distributere",
   introHeading: "Porodična firma za profesionalnu gastronomiju",
@@ -19,14 +19,14 @@ export const company: Company = {
     "[NAČIN RADA – otkup, prerada i/ili distribucija, opisani onako kako zaista radite.]",
   ],
   callToAction: "Zatražite ponudu za vaše poslovanje.",
+  // Logo je vektorski, u components/brand/logoPaths.ts (iz originalnog logotipa firme).
   logo: {
-    label: "[LOGO]",
-    hint: "Vektorski format (SVG, PDF ili AI), svetla i tamna varijanta.",
+    label: "Linea Unica D.O.O",
   },
   contact: {
-    phone: "[TELEFON]",
-    email: "[E-MAIL]",
-    address: "[ADRESA]",
+    phone: "+381 65 3358105",
+    email: "lineaunicaserbia@gmail.com",
+    address: "Vuka Karadžića 68B, Kuršumlija",
     website: "[WEB ADRESA]",
   },
   // Privremeno: QR kod sadrži ovaj tekst, ne pravi link. Zameniti stvarnim URL-om kataloga ili sajta.

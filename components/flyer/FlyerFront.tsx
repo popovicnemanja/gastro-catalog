@@ -3,6 +3,7 @@ import type { Geometry } from "@/lib/geometry";
 import { Sheet } from "@/components/print/Sheet";
 import { PhotoSlot } from "@/components/media/PhotoSlot";
 import { LogoMark } from "@/components/brand/LogoMark";
+import { MushroomWatermark } from "@/components/brand/MushroomWatermark";
 import { Ornament } from "@/components/brand/Ornament";
 import { Text } from "@/components/primitives/Text";
 
@@ -15,7 +16,7 @@ export function FlyerFront({ geo }: { geo: Geometry }) {
       geo={geo}
       label="Flajer – prednja"
       background={
-        <div className="absolute inset-0 bg-forest-900">
+        <div className="absolute inset-0 bg-coal-900">
           <PhotoSlot
             photo={photos.flyerPorcini}
             className="absolute left-0 right-0 top-0"
@@ -27,17 +28,18 @@ export function FlyerFront({ geo }: { geo: Geometry }) {
               className="absolute inset-0"
               style={{
                 background:
-                  "linear-gradient(to bottom, rgba(19,27,21,.86) 0%, rgba(19,27,21,.58) 15%, rgba(19,27,21,0) 34%), linear-gradient(to top, #1a251d 0%, #1a251d 3%, rgba(26,37,29,.86) 13%, rgba(26,37,29,0) 42%), rgba(19,27,21,.1)",
+                  "linear-gradient(to bottom, rgba(17,17,17,.86) 0%, rgba(17,17,17,.58) 15%, rgba(17,17,17,0) 34%), linear-gradient(to top, #161616 0%, #161616 3%, rgba(22,22,22,.86) 13%, rgba(22,22,22,0) 42%), rgba(17,17,17,.1)",
               }}
             />
           </PhotoSlot>
           {/* Prekriva subpikselni spoj fotografije i pozadine */}
-          <div className="absolute bottom-0 left-0 right-0 bg-forest-900" style={{ top: `calc(${PHOTO_H}mm + var(--b) - 0.8mm)` }} />
+          <div className="absolute bottom-0 left-0 right-0 bg-coal-900" style={{ top: `calc(${PHOTO_H}mm + var(--b) - 0.8mm)` }} />
+          <MushroomWatermark tone="dark" width={150} right={-24} bottom={-2} />
         </div>
       }
     >
       <div className="absolute left-0 right-0 flex justify-center" style={{ top: "10mm" }}>
-        <LogoMark size={17} tone="light" />
+        <LogoMark size={15} tone="light" />
       </div>
 
       <div className="absolute text-center" style={{ left: "var(--margin)", right: "var(--margin)", top: `${PHOTO_H - 6}mm` }}>
@@ -45,7 +47,7 @@ export function FlyerFront({ geo }: { geo: Geometry }) {
           <Text>{company.name}</Text>
         </h1>
         <Ornament width={30} className="my-[4.5mm] text-gold-400" />
-        <p className="font-serif italic text-gold-300" style={{ fontSize: "13pt", lineHeight: 1.25 }}>
+        <p className="font-serif text-gold-300" style={{ fontSize: "13pt", lineHeight: 1.25 }}>
           <Text>{company.tagline}</Text>
         </p>
       </div>
@@ -62,7 +64,7 @@ export function FlyerFront({ geo }: { geo: Geometry }) {
               className="flex items-baseline gap-[2.6mm] border-b-[0.2mm] border-cream-100/15 py-[2.6mm]"
               style={{ paddingLeft: i % 2 ? "5mm" : 0, borderLeft: i % 2 ? "0.2mm solid rgb(244 238 226 / .15)" : undefined }}
             >
-              <span className="font-serif italic text-gold-400" style={{ fontSize: "10pt" }}>
+              <span className="font-serif text-gold-400" style={{ fontSize: "10pt" }}>
                 {c.number}
               </span>
               <span className="font-sans text-cream-50" style={{ fontSize: "8pt", fontWeight: 400, letterSpacing: "0.03em" }}>

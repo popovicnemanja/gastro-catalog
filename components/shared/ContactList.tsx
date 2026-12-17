@@ -18,7 +18,7 @@ export function ContactList({ tone = "dark", className }: { tone?: "dark" | "lig
           <dt className={cn("eyebrow-sm", onDark ? "text-gold-300" : "text-gold-800")}>
             {r.label}
           </dt>
-          <dd className={cn("font-sans", onDark ? "text-cream-50" : "text-forest-900")} style={{ fontSize: "8.4pt", fontWeight: 400, letterSpacing: "0.02em" }}>
+          <dd className={cn("font-sans", onDark ? "text-cream-50" : "text-coal-900")} style={{ fontSize: "8.4pt", fontWeight: 400, letterSpacing: "0.02em" }}>
             <Text>{company.contact[r.key]}</Text>
           </dd>
         </div>

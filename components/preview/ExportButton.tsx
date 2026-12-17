@@ -7,7 +7,7 @@ import { pdfHref } from "./PreviewToolbar";
 export function ExportButton({ doc, variant }: { doc: "katalog" | "flajer"; variant: Variant }) {
   const [busy, setBusy] = useState(false);
   const cls =
-    "rounded-sm bg-forest-900 px-3 py-1.5 text-[13px] text-cream-50 transition hover:bg-forest-700 disabled:opacity-60";
+    "rounded-sm bg-coal-900 px-3 py-1.5 text-[13px] text-cream-50 transition hover:bg-coal-700 disabled:opacity-60";
   return (
     <button
       className={cls}

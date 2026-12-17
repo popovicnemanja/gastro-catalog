@@ -5,7 +5,7 @@ import { cn } from "@/lib/cn";
 export async function QrCode({
   value,
   size = 24,
-  color = "#1a251d",
+  color = "#161616",
   className,
 }: {
   value: string;

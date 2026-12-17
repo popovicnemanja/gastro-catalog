@@ -5,30 +5,28 @@
    Boje su definisane u sRGB (ekran / digitalni PDF). CMYK vrednosti za štampu
    se određuju u dogovoru sa štamparijom – videti docs/STAMPA.md. */
 @theme {
-  --color-forest-950: #131b15;
-  --color-forest-900: #1a251d;
-  --color-forest-800: #233127;
-  --color-forest-700: #2e3f32;
-  --color-olive-700: #4f5536;
-  --color-olive-600: #5f6640;
-  --color-olive-500: #767c51;
-  --color-olive-300: #a9aa82;
-  --color-cream-50: #faf6ee;
-  --color-cream-100: #f4eee2;
-  --color-cream-200: #ebe3d2;
-  --color-sand-300: #dccfb6;
-  --color-sand-400: #c6b597;
-  --color-earth-600: #7a5c43;
-  --color-earth-800: #4a3a2c;
-  --color-gold-800: #6b5431; /* sitan zlatni tekst na svetloj podlozi (kontrast ≥ 4.5:1) */
-  --color-gold-700: #82683d;
-  --color-gold-500: #a88a55;
-  --color-gold-400: #bfa273;
-  --color-gold-300: #d6c196;
-  --color-ink: #1d231e;
+  /* Primarna boja brenda je crna (etiketa i logo „Linea Unica“). */
+  --color-coal-950: #0e0e0e;
+  --color-coal-900: #141414;
+  --color-coal-800: #1f1e1c;
+  --color-coal-700: #2a2826;
+  /* Bež i krem – podloge i vodeni žig sa pečurkama. */
+  --color-cream-50: #faf7f1;
+  --color-cream-100: #f5f0e8;
+  --color-cream-200: #ece4d6;
+  --color-sand-300: #ddd0b9;
+  --color-sand-400: #c8b494;
+  /* Boja klobuka vrganja – akcenat (naslovi kolona, brojevi, linije). */
+  --color-gold-800: #6e5434; /* sitan tekst na svetloj podlozi (kontrast ≥ 4.5:1) */
+  --color-gold-700: #7f603c;
+  --color-gold-500: #a8835a;
+  --color-gold-400: #c8a27a;
+  --color-gold-300: #dcc4a2;
+  --color-ink: #111111;
 
-  --font-serif: "EB Garamond", Garamond, "Times New Roman", serif;
-  --font-sans: "Jost", "Helvetica Neue", Arial, sans-serif;
+  /* Inter Tight – font najbliži slovima iz logotipa. */
+  --font-serif: "Inter Tight", "Helvetica Neue", Arial, sans-serif;
+  --font-sans: "Inter Tight", "Helvetica Neue", Arial, sans-serif;
 }
 
 @layer base {
@@ -63,8 +61,8 @@
 }
 @utility display {
   font-family: var(--font-serif);
-  font-weight: 400;
-  letter-spacing: 0;
+  font-weight: 300;
+  letter-spacing: 0.01em;
   line-height: 1.06;
   font-feature-settings: "liga" 1, "kern" 1;
 }

@@ -13,7 +13,7 @@ export function CoverPage({ geo }: { geo: Geometry }) {
       geo={geo}
       label="Naslovna"
       background={
-        <div className="absolute inset-0 bg-forest-950">
+        <div className="absolute inset-0 bg-coal-950">
           <PhotoSlot
             photo={photos.coverPorcini}
             className="absolute inset-0"
@@ -25,14 +25,14 @@ export function CoverPage({ geo }: { geo: Geometry }) {
               className="absolute inset-0"
               style={{
                 background:
-                  "linear-gradient(to bottom, rgba(19,27,21,.78) 0%, rgba(19,27,21,.35) 14%, rgba(19,27,21,0) 30%)",
+                  "linear-gradient(to bottom, rgba(17,17,17,.78) 0%, rgba(17,17,17,.35) 14%, rgba(17,17,17,0) 30%)",
               }}
             />
             <div
               className="absolute inset-0"
               style={{
                 background:
-                  "linear-gradient(to top, #131b15 0%, rgba(19,27,21,.96) 20%, rgba(19,27,21,.8) 31%, rgba(19,27,21,.35) 45%, rgba(19,27,21,0) 58%), rgba(19,27,21,.12)",
+                  "linear-gradient(to top, #111111 0%, rgba(17,17,17,.96) 20%, rgba(17,17,17,.8) 31%, rgba(17,17,17,.35) 45%, rgba(17,17,17,0) 58%), rgba(17,17,17,.12)",
               }}
             />
           </PhotoSlot>
@@ -42,7 +42,7 @@ export function CoverPage({ geo }: { geo: Geometry }) {
       {/* Zaglavlje */}
       <header className="absolute flex items-start justify-between" style={{ left: "18mm", right: "18mm", top: "16mm" }}>
         <span className="eyebrow mt-[10mm] w-[50mm] text-cream-100/95">{documentMeta.catalogTitle}</span>
-        <LogoMark size={23} tone="light" />
+        <LogoMark size={18} tone="light" />
         <span className="eyebrow mt-[10mm] w-[50mm] text-right text-cream-100/95">
           Izdanje <Text>[GODINA]</Text>
         </span>
@@ -55,7 +55,7 @@ export function CoverPage({ geo }: { geo: Geometry }) {
           <Text>{company.name}</Text>
         </h1>
         <Ornament width={40} className="my-[7mm] text-gold-400" />
-        <p className="font-serif italic text-cream-100" style={{ fontSize: "18pt", lineHeight: 1.25, fontWeight: 400 }}>
+        <p className="font-serif text-cream-100" style={{ fontSize: "18pt", lineHeight: 1.25, fontWeight: 400 }}>
           <Text>{company.tagline}</Text>
         </p>
         <p className="mx-auto mt-[4.5mm] max-w-[120mm] font-sans text-cream-100/70" style={{ fontSize: "8.6pt", fontWeight: 300, letterSpacing: "0.05em" }}>

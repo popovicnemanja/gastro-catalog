@@ -24,19 +24,18 @@ const packagingPhotoHint = "Stvarna fotografija ambalaže";
 export const products: Product[] = [
   {
     id: "proizvod-1",
-    categoryId: "kat-1",
-    name: "[NAZIV PROIZVODA]",
-    latinName: "[Latinski naziv]",
+    categoryId: "kat-6",
+    name: "Ajvar sa vrganjem",
+    latinName: "Boletus edulis",
     usage: "[PREPORUKA ZA UPOTREBU U KUHINJI – npr. jela, način pripreme. Samo potvrđene informacije.]",
-  lead: "[KRATAK UVOD O PROIZVODU – jedna rečenica koja ga predstavlja kuvaru ili nabavci.]",
+    lead: "[KRATAK UVOD O PROIZVODU – jedna rečenica koja ga predstavlja kuvaru ili nabavci.]",
     description: [
-      "[OPIS PROIZVODA – izgled, način pripreme ili obrade, upotreba u kuhinji. Navesti samo potvrđene informacije.]",
+      "Sastojci: pečena paprika, suncokretovo ulje, vrganj (Boletus edulis), so. Posni proizvod.",
       "[DODATNE NAPOMENE – sezona dostupnosti, mogućnosti isporuke ili posebni zahtevi kupaca.]",
     ],
     packaging: [
-      { type: "[VRSTA PAKOVANJA 1]", weight: "[GRAMAŽA]" },
-      { type: "[VRSTA PAKOVANJA 2]", weight: "[GRAMAŽA]" },
-      { type: "[VRSTA PAKOVANJA 3]", weight: "[GRAMAŽA]" },
+      { type: "Tegla", weight: "350 g" },
+      { type: "Tegla", weight: "550 g" },
     ],
     specs: specTemplate(),
     photos: {

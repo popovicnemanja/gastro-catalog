@@ -1,14 +1,10 @@
 import type { Metadata } from "next";
 // Statički (ne-varijabilni) fontovi: Chromium ih u PDF ugrađuje kao TrueType subset,
 // što štamparije prihvataju (varijabilni fontovi bi bili ugrađeni kao Type 3).
-import "@fontsource/eb-garamond/400.css";
-import "@fontsource/eb-garamond/500.css";
-import "@fontsource/eb-garamond/400-italic.css";
-import "@fontsource/eb-garamond/500-italic.css";
-import "@fontsource/jost/300.css";
-import "@fontsource/jost/400.css";
-import "@fontsource/jost/500.css";
-import "@fontsource/jost/600.css";
+import "@fontsource/inter-tight/300.css";
+import "@fontsource/inter-tight/400.css";
+import "@fontsource/inter-tight/500.css";
+import "@fontsource/inter-tight/600.css";
 import "./globals.css";
 import { company } from "@/content";
 

@@ -71,7 +71,7 @@ function CropMarks({ geo, label }: { geo: Geometry; label?: string }) {
       {lines.map(([x1, y1, x2, y2], i) => (
         <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} stroke="#000" strokeWidth={0.1} />
       ))}
-      <text x={t} y={H - 2.5} fontSize={2.1} fontFamily="Jost, sans-serif" fill="#000">
+      <text x={t} y={H - 2.5} fontSize={2.1} fontFamily="Inter Tight, sans-serif" fill="#000">
         {`${geo.format} ${geo.trimW}×${geo.trimH} mm · bleed ${b} mm${label ? ` · ${label}` : ""}`}
       </text>
     </svg>

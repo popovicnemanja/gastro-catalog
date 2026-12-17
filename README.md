@@ -131,8 +131,12 @@ scripts/export-pdf.mjs      izvoz svih varijanti
 | playwright-core (Chromium) | PDF iz istog HTML/CSS-a kao pregled: precizan raspored u mm, vektorski tekst, ugrađeni fontovi, fotografije u originalnoj rezoluciji |
 | pdf-lib | posle izvoza: tačne dimenzije strane, TrimBox/BleedBox, metapodaci |
 | qrcode | QR kod kao vektor (SVG) |
-| @fontsource/eb-garamond, @fontsource/jost | fontovi lokalno, bez CDN-a; statičke verzije jer se u PDF ugrađuju kao TrueType (varijabilne bi bile Type 3) |
+| @fontsource/inter-tight | font lokalno, bez CDN-a; statičke verzije jer se u PDF ugrađuju kao TrueType (varijabilne bi bile Type 3) |
 
-**Fontovi:** EB Garamond (naslovi, brend poruke) i Jost (opisi, specifikacije, kontakt).
-Prvobitno je testiran Cormorant Garamond, ali su kvačice na č, š, ž bile pomerene – zato EB Garamond,
-koji ispravno prikazuje sve srpske znakove u svim stilovima.
+**Vizuelni identitet** (prema logotipu, etiketi i ponudi firme Linea Unica d.o.o.):
+
+- **Logo** – vektorizovan iz originalnog logotipa (`components/brand/logoPaths.ts`), boji se preko CSS boje
+  (crn na svetloj, krem na tamnoj podlozi).
+- **Boje** – crna kao primarna (`coal-*`), krem i bež podloge, boja klobuka vrganja kao akcenat (`gold-*`).
+- **Font** – Inter Tight, najbliži slovima iz logotipa; naslovi u tankom rezu (300), tekst 400–600.
+- **Vodeni žig** – pečurke i linija tla iz logotipa u bež boji (`components/brand/MushroomWatermark.tsx`).

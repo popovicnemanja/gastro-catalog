@@ -25,12 +25,12 @@ export function Folio({
           {String(page).padStart(2, "0")}
         </span>
         {section && (
-          <span className={cn("eyebrow-sm", dark ? "text-cream-100/80" : "text-forest-800/80")}>
+          <span className={cn("eyebrow-sm", dark ? "text-cream-100/80" : "text-coal-800/80")}>
             {section}
           </span>
         )}
       </div>
-      <span className={cn("eyebrow-sm", dark ? "text-cream-100/80" : "text-forest-800/80")}>
+      <span className={cn("eyebrow-sm", dark ? "text-cream-100/80" : "text-coal-800/80")}>
         <Text>{company.name}</Text> · {documentMeta.catalogTitle}
       </span>
     </div>

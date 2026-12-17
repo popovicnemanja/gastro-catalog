@@ -1,6 +1,7 @@
 import { collaboration, company } from "@/content";
 import type { Geometry } from "@/lib/geometry";
 import { Sheet } from "@/components/print/Sheet";
+import { MushroomWatermark } from "@/components/brand/MushroomWatermark";
 import { Ornament } from "@/components/brand/Ornament";
 import { ContactList } from "@/components/shared/ContactList";
 import { QrCode } from "@/components/shared/QrCode";
@@ -17,14 +18,15 @@ export function FlyerBack({ geo }: { geo: Geometry }) {
       label="Flajer – zadnja"
       background={
         <div className="absolute inset-0 bg-cream-100">
-          <div className="absolute bottom-0 left-0 right-0 bg-forest-900" style={{ top: `calc(${BAND_Y}mm + var(--b))` }} />
+          <MushroomWatermark tone="light" width={130} right={-10} bottom={84} />
+          <div className="absolute bottom-0 left-0 right-0 bg-coal-900" style={{ top: `calc(${BAND_Y}mm + var(--b))` }} />
         </div>
       }
     >
       {/* Predstavljanje */}
       <section className="absolute" style={{ left: "var(--margin)", right: "var(--margin)", top: "14mm" }}>
         <div className="eyebrow text-gold-700">O nama</div>
-        <h2 className="display mt-[3mm] text-forest-900" style={{ fontSize: "17pt", lineHeight: 1.12 }}>
+        <h2 className="display mt-[3mm] text-coal-900" style={{ fontSize: "17pt", lineHeight: 1.12 }}>
           <Text>{company.introHeading}</Text>
         </h2>
         <Ornament width={22} align="left" className="my-[3.5mm] text-gold-500" />
@@ -41,12 +43,12 @@ export function FlyerBack({ geo }: { geo: Geometry }) {
         </div>
         <ul className="mt-[2mm] grid grid-cols-2 gap-x-[8mm]">
           {collaboration.map((c, i) => (
-            <li key={c.id} className="border-b-[0.2mm] border-forest-900/12 py-[3.4mm]">
+            <li key={c.id} className="border-b-[0.2mm] border-coal-900/12 py-[3.4mm]">
               <div className="flex items-baseline gap-[2.4mm]">
-                <span className="w-[5mm] font-serif italic text-gold-700" style={{ fontSize: "10pt" }}>
+                <span className="w-[5mm] font-serif text-gold-700" style={{ fontSize: "10pt" }}>
                   {NUMERALS[i]}
                 </span>
-                <span className="font-serif text-forest-900" style={{ fontSize: "12pt", fontWeight: 500 }}>
+                <span className="font-serif text-coal-900" style={{ fontSize: "12pt", fontWeight: 500 }}>
                   {c.title}
                 </span>
               </div>
@@ -60,7 +62,7 @@ export function FlyerBack({ geo }: { geo: Geometry }) {
 
       {/* Kontakt */}
       <section className="absolute" style={{ left: "var(--margin)", right: "var(--margin)", top: `${BAND_Y + 13}mm` }}>
-        <p className="font-serif italic text-cream-50" style={{ fontSize: "15pt", lineHeight: 1.2 }}>
+        <p className="font-serif text-cream-50" style={{ fontSize: "15pt", lineHeight: 1.2 }}>
           <Text>{company.callToAction}</Text>
         </p>
         <Ornament width={22} align="left" className="mb-[4mm] mt-[3.5mm] text-gold-400" />

@@ -194,7 +194,7 @@ export function PreviewToolbar({
             onClick={exportPdf}
             disabled={busy}
             aria-label={`Izvezi PDF · ${VARIANT_LABELS[variant]}`}
-            className={cn("h-9 shrink-0 rounded-md bg-cream-100 px-3 font-medium text-forest-950 disabled:opacity-60", focus)}
+            className={cn("h-9 shrink-0 rounded-md bg-cream-100 px-3 font-medium text-coal-950 disabled:opacity-60", focus)}
           >
             {busy ? "…" : "PDF"}
           </button>
@@ -225,7 +225,7 @@ export function PreviewToolbar({
               key={v}
               href={href(v)}
               aria-current={v === variant ? "page" : undefined}
-              className={cn("px-3 py-1.5 transition", v === variant ? "bg-gold-500 text-forest-950" : "hover:bg-white/10", focus)}
+              className={cn("px-3 py-1.5 transition", v === variant ? "bg-gold-500 text-coal-950" : "hover:bg-white/10", focus)}
             >
               {VARIANT_LABELS[v]}
             </Link>
@@ -239,7 +239,7 @@ export function PreviewToolbar({
           type="button"
           onClick={exportPdf}
           disabled={busy}
-          className={cn("ml-auto rounded-md bg-cream-100 px-4 py-2 font-medium text-forest-950 transition hover:bg-gold-300 disabled:opacity-60", focus)}
+          className={cn("ml-auto rounded-md bg-cream-100 px-4 py-2 font-medium text-coal-950 transition hover:bg-gold-300 disabled:opacity-60", focus)}
         >
           {busy ? "Generišem PDF…" : `Izvezi PDF · ${VARIANT_LABELS[variant]}`}
         </button>

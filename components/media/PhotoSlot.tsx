@@ -36,7 +36,7 @@ export function IllustrativeLabel({
   return (
     <div
       className={cn(
-        "absolute z-10 flex items-center gap-[1.4mm] rounded-[0.8mm] bg-forest-950/60 px-[1.8mm] py-[0.9mm] font-sans text-cream-100/90",
+        "absolute z-10 flex items-center gap-[1.4mm] rounded-[0.8mm] bg-coal-950/60 px-[1.8mm] py-[0.9mm] font-sans text-cream-100/90",
         cornerClass[corner],
       )}
       style={{ ...style, fontSize: "6pt", letterSpacing: "0.05em", lineHeight: 1.2 }}
@@ -107,11 +107,11 @@ export function PhotoSlot({
   const dark = tone === "dark";
   return (
     <div
-      className={cn(pos, "overflow-hidden", dark ? "bg-forest-800" : "bg-sand-300", className)}
+      className={cn(pos, "overflow-hidden", dark ? "bg-coal-800" : "bg-sand-300", className)}
       style={{
         ...style,
         backgroundImage: dark
-          ? "radial-gradient(120% 90% at 50% 40%, #2e3f32 0%, #1a251d 100%)"
+          ? "radial-gradient(120% 90% at 50% 40%, #2a2826 0%, #161616 100%)"
           : "radial-gradient(120% 90% at 50% 38%, #e9dfca 0%, #d6c7aa 100%)",
       }}
     >
@@ -123,10 +123,10 @@ export function PhotoSlot({
         <MushroomLine size={iconSize} className={dark ? "text-gold-300/70" : "text-gold-700/60"} />
         {slot && (
           <>
-            <div className={cn("eyebrow mt-[3.5mm] ph", dark ? "text-cream-100/85" : "text-forest-800/80")}>{slot.label}</div>
+            <div className={cn("eyebrow mt-[3.5mm] ph", dark ? "text-cream-100/85" : "text-coal-800/80")}>{slot.label}</div>
             {slot.hint && (
               <div
-                className={cn("mt-[1.6mm] font-sans", dark ? "text-cream-100/80" : "text-forest-800/80")}
+                className={cn("mt-[1.6mm] font-sans", dark ? "text-cream-100/80" : "text-coal-800/80")}
                 style={{ fontSize: "6pt", letterSpacing: "0.04em", lineHeight: 1.45 }}
               >
                 {slot.hint}

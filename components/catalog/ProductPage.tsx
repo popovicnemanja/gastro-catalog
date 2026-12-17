@@ -2,6 +2,7 @@ import { categories, getProduct } from "@/content";
 import type { Geometry } from "@/lib/geometry";
 import { Sheet } from "@/components/print/Sheet";
 import { PhotoSlot } from "@/components/media/PhotoSlot";
+import { MushroomWatermark } from "@/components/brand/MushroomWatermark";
 import { Ornament } from "@/components/brand/Ornament";
 import { Text } from "@/components/primitives/Text";
 import { Folio } from "./Folio";
@@ -52,6 +53,7 @@ export function ProductPage({
             className="absolute bottom-0 left-0 right-0 bg-cream-200"
             style={{ top: `calc(${SPLIT_Y}mm + var(--b))` }}
           />
+          <MushroomWatermark tone="light" width={160} right={-14} bottom={22} />
         </div>
       }
     >
@@ -60,7 +62,7 @@ export function ProductPage({
         className="absolute flex items-center justify-between"
         style={{ left: `${PHOTO_W + 12}mm`, right: "var(--margin)", top: "15mm" }}
       >
-        <span className="eyebrow-sm text-forest-800/80">{section}</span>
+        <span className="eyebrow-sm text-coal-800/80">{section}</span>
         {/* Broj kategorije je uvek označen rečju „Kategorija“ – broj strane je samo u podnožju (Folio). */}
         {cat && <span className="eyebrow-sm text-gold-800">Kategorija {cat.number}</span>}
       </div>
@@ -72,14 +74,14 @@ export function ProductPage({
             <Text>{cat.name}</Text>
           </div>
         )}
-        <h2 className="display text-forest-900" style={{ fontSize: "26pt" }}>
+        <h2 className="display text-coal-900" style={{ fontSize: "26pt" }}>
           <Text>{p.name}</Text>
         </h2>
-        <div className="mt-[2.5mm] font-serif italic text-olive-600" style={{ fontSize: "12pt" }}>
+        <div className="mt-[2.5mm] font-serif text-gold-700" style={{ fontSize: "12pt" }}>
           <Text>{p.latinName}</Text>
         </div>
         <Ornament width={26} align="left" className="my-[7mm] text-gold-500" />
-        <p className="font-serif text-forest-800" style={{ fontSize: "12pt", lineHeight: 1.42, fontWeight: 400 }}>
+        <p className="font-serif text-coal-800" style={{ fontSize: "12pt", lineHeight: 1.42, fontWeight: 400 }}>
           <Text>{p.lead}</Text>
         </p>
         <div className="mt-[6mm] space-y-[3mm]">
@@ -99,7 +101,7 @@ export function ProductPage({
         <div className="eyebrow-sm text-gold-800">
           Preporuka za upotrebu
         </div>
-        <p className="mt-[2mm] font-serif italic text-forest-800" style={{ fontSize: "10.5pt", lineHeight: 1.42 }}>
+        <p className="mt-[2mm] font-serif text-coal-800" style={{ fontSize: "10.5pt", lineHeight: 1.42 }}>
           <Text>{p.usage}</Text>
         </p>
       </aside>
@@ -118,13 +120,13 @@ export function ProductPage({
         <PhotoSlot slot={p.photos.packaging} className="h-[56mm]" iconSize={10} frameInset={2.5} />
 
         <section>
-          <h3 className="font-serif text-forest-900" style={{ fontSize: "13pt", fontWeight: 500 }}>
+          <h3 className="font-serif text-coal-900" style={{ fontSize: "13pt", fontWeight: 500 }}>
             Dostupna pakovanja
           </h3>
           <ul className="mt-[3mm] border-t-[0.2mm] border-gold-500/60">
             {p.packaging.map((opt, i) => (
-              <li key={i} className="border-b-[0.2mm] border-forest-900/12 py-[2.4mm]">
-                <div className="font-sans text-forest-900" style={{ fontSize: "7.8pt", fontWeight: 400 }}>
+              <li key={i} className="border-b-[0.2mm] border-coal-900/12 py-[2.4mm]">
+                <div className="font-sans text-coal-900" style={{ fontSize: "7.8pt", fontWeight: 400 }}>
                   <Text>{opt.type}</Text>
                 </div>
                 <div className="mt-[0.6mm] font-serif text-gold-800" style={{ fontSize: "10.5pt", fontWeight: 500 }}>
@@ -136,16 +138,16 @@ export function ProductPage({
         </section>
 
         <section>
-          <h3 className="font-serif text-forest-900" style={{ fontSize: "13pt", fontWeight: 500 }}>
+          <h3 className="font-serif text-coal-900" style={{ fontSize: "13pt", fontWeight: 500 }}>
             Specifikacija
           </h3>
           <dl className="mt-[3mm] border-t-[0.2mm] border-gold-500/60">
             {p.specs.map((s) => (
-              <div key={s.label} className="flex items-baseline justify-between gap-[3mm] border-b-[0.2mm] border-forest-900/12 py-[1.75mm]">
-                <dt className="eyebrow-sm text-forest-800/80" style={{ letterSpacing: "0.14em" }}>
+              <div key={s.label} className="flex items-baseline justify-between gap-[3mm] border-b-[0.2mm] border-coal-900/12 py-[1.75mm]">
+                <dt className="eyebrow-sm text-coal-800/80" style={{ letterSpacing: "0.14em" }}>
                   {s.label}
                 </dt>
-                <dd className="text-right font-sans text-forest-900" style={{ fontSize: "7.6pt", fontWeight: 400 }}>
+                <dd className="text-right font-sans text-coal-900" style={{ fontSize: "7.6pt", fontWeight: 400 }}>
                   <Text>{s.value}</Text>
                 </dd>
               </div>
