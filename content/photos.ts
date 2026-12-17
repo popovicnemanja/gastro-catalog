@@ -34,6 +34,13 @@ export const photos = {
     focus: "50% 45%",
     credit: commonsCC0,
   },
+  /** Stvarna fotografija: panirani vrganj firme, serviran u restoranu (doterane boje, ispeglan stolnjak). */
+  paniraniVrganj: {
+    src: "/photos/firma/panirani-vrganj-restoran.jpg",
+    alt: "Panirani vrganj Linea Unica, serviran u restoranu sa pomfritom i kečapom",
+    source: "firma",
+    focus: "50% 52%",
+  },
 } satisfies Record<string, Photo>;
 
 export const illustrativePhotos: Photo[] = [photos.coverPorcini];

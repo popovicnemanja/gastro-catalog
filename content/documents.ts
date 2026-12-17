@@ -10,6 +10,7 @@ export type CatalogPage =
 export const catalogPages: CatalogPage[] = [
   { kind: "cover" },
   { kind: "product", productId: "proizvod-1", section: "Asortiman" },
+  { kind: "product", productId: "proizvod-2", section: "Asortiman" },
 ];
 
 /** Strane planirane za sledeću fazu (prikazuju se u pregledu kao plan). */

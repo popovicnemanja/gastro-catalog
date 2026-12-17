@@ -97,7 +97,7 @@ bez tvrdnji o poreklu, sertifikatima, kapacitetima ili karakteristikama – treb
 
 | Fotografija | Autor | Licenca | Izvor |
 | --- | --- | --- | --- |
-| Vrganj u jesenjem lišću (naslovna, flajer) | Haagen01 | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Boletus_Edulis_2025.jpg) |
+| Vrganj u jesenjem lišću (naslovna kataloga) | Haagen01 | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Boletus_Edulis_2025.jpg) |
 
 ## Struktura koda
 

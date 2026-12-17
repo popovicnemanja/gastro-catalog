@@ -1,4 +1,5 @@
 import type { Product, SpecRow } from "./types";
+import { photos } from "./photos";
 
 /**
  * PROIZVODI – svaki proizvod dobija svoju stranu u katalogu.
@@ -40,6 +41,27 @@ export const products: Product[] = [
     specs: specTemplate(),
     photos: {
       product: { label: "[FOTOGRAFIJA PROIZVODA]", hint: productPhotoHint },
+      packaging: { label: "[FOTOGRAFIJA AMBALAŽE]", hint: packagingPhotoHint },
+    },
+  },
+  {
+    id: "proizvod-2",
+    categoryId: "kat-2",
+    name: "Panirani vrganj",
+    latinName: "Boletus edulis",
+    usage: "[PREPORUKA ZA UPOTREBU U KUHINJI – npr. način pripreme (prženje, rerna), prilozi. Samo potvrđene informacije.]",
+    lead: "[KRATAK UVOD O PROIZVODU – jedna rečenica koja ga predstavlja kuvaru ili nabavci.]",
+    description: [
+      "[OPIS PROIZVODA – izgled, način pripreme ili obrade, upotreba u kuhinji. Navesti samo potvrđene informacije.]",
+      "Posni proizvod.",
+    ],
+    packaging: [
+      { type: "[VRSTA PAKOVANJA]", weight: "1 kg" },
+      { type: "[VRSTA PAKOVANJA]", weight: "300 g" },
+    ],
+    specs: specTemplate(),
+    photos: {
+      product: { label: "[FOTOGRAFIJA PROIZVODA]", hint: productPhotoHint, photo: photos.paniraniVrganj },
       packaging: { label: "[FOTOGRAFIJA AMBALAŽE]", hint: packagingPhotoHint },
     },
   },

@@ -18,7 +18,7 @@ export function FlyerFront({ geo }: { geo: Geometry }) {
       background={
         <div className="absolute inset-0 bg-coal-900">
           <PhotoSlot
-            photo={photos.flyerPorcini}
+            photo={photos.paniraniVrganj}
             className="absolute left-0 right-0 top-0"
             style={{ height: `calc(${PHOTO_H}mm + var(--b))` }}
             labelCorner="bottom-right"
